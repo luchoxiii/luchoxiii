@@ -1,9 +1,10 @@
 ### 🌍 [Español](README.md) | [🇬🇧 English](README.en.md) | [🇫🇷 Français](readme.fr.md)  | 🇧🇷 [Português](readme.pt.md)
 
 👋 ¡Hola a todos!  
+Data Science Engineer | Machine Learning | Generative AI & LLMs | MLOps <br>
 Me llamo **Luciano**, pero pueden decirme **Lucho**.  
 ¡Bienvenidos a mi perfil de GitHub!
-
++6 años desarrollando modelos, pipelines y soluciones analíticas. Experiencia en IA generativa, LLMs y agentes de IA, con enfoque en AI Safety, gobernanza de datos, seguridad y ciberseguridad aplicada a entornos de datos e inteligencia artificial
 
 ---
 
@@ -30,6 +31,10 @@ Me llamo **Luciano**, pero pueden decirme **Lucho**.
 - ⚙️ [Automatización & Otras Cosas](https://github.com/luchoxiii/Automatizacion-Others)
   - [Documentación](https://github.com/luchoxiii/Automatizacion-Others/tree/main/Books)
 
+
+---
+
+[Dame un Cafe](https://ko-fi.com/luchoxiii)
 
 ---
 
