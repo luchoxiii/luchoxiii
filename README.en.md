@@ -1,9 +1,13 @@
 ### 🌍 [Español](README.md) | [🇬🇧 English](README.en.md) | [🇫🇷 Français](readme.fr.md)  | 🇧🇷 [Português](readme.pt.md)
 
 
-👋 Hi everyone!  
+👋 Hello everyone!  
+**Data Science Engineer | Machine Learning | Generative AI & LLMs | MLOps** <br>
+
 My name is **Luciano**, but you can call me **Lucho**.  
 Welcome to my GitHub profile!
+
+I have **6+ years of experience** developing machine learning models, data pipelines, and analytical solutions. My expertise includes **Generative AI, Large Language Models (LLMs), and AI Agents**, with a strong focus on **AI Safety, Data Governance, Security, and Cybersecurity** for data and artificial intelligence environments.
 
 
 ---
@@ -30,6 +34,16 @@ Welcome to my GitHub profile!
 - 🌍 [Geospatial](https://github.com/luchoxiii/Geo-analysis)
 - ⚙️ [Automation & Other Projects](https://github.com/luchoxiii/Automatizacion-Others)
   - [Documentation](https://github.com/luchoxiii/Automatizacion-Others/tree/main/Books)
+
+---
+
+## ☕ Support My Work
+
+If you found any of my projects useful and would like to support the development of open-source content, you can buy me a coffee.
+
+<a href="https://ko-fi.com/luchoxiii" target="_blank">
+  <img src="https://img.shields.io/badge/Ko--fi-☕%20Buy%20Me%20a%20Coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" />
+</a>
 
 ---
 
