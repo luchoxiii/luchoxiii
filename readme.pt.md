@@ -1,8 +1,12 @@
 ### 🌍 [Español](README.md) | [🇬🇧 English](README.en.md) | [🇫🇷 Français](readme.fr.md)  | 🇧🇷 [Português](readme.pt.md)
 
 👋 Olá a todos!  
-Meu nome é **Luciano**, mas podem me chamar de **Lucho**.  
-Bem-vindos ao meu perfil no GitHub!
+**Data Science Engineer | Machine Learning | IA Generativa & LLMs | MLOps** <br>
+
+Meu nome é **Luciano**, mas pode me chamar de **Lucho**.  
+Bem-vindo ao meu perfil do GitHub!
+
+Tenho **mais de 6 anos de experiência** desenvolvendo modelos de Machine Learning, pipelines de dados e soluções analíticas. Minha experiência inclui **IA Generativa, Grandes Modelos de Linguagem (LLMs) e Agentes de IA**, com foco em **AI Safety, Governança de Dados, Segurança e Cibersegurança** aplicadas a ambientes de dados e inteligência artificial.
 
 ---
 
@@ -30,6 +34,14 @@ Bem-vindos ao meu perfil no GitHub!
   - [Documentação](https://github.com/luchoxiii/Automatizacion-Others/tree/main/Books)
 
 ---
+
+## ☕ Apoie meu trabalho
+
+Se algum dos meus projetos foi útil para você e deseja apoiar o desenvolvimento de conteúdo de código aberto, você pode me pagar um café.
+
+<a href="https://ko-fi.com/luchoxiii" target="_blank">
+  <img src="https://img.shields.io/badge/Ko--fi-☕%20Me%20Pague%20um%20Café-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" />
+</a>
 
 ---
 
