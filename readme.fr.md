@@ -1,44 +1,49 @@
 ### 🌍 [Español](README.md) | [🇬🇧 English](README.en.md) | [🇫🇷 Français](readme.fr.md)  | 🇧🇷 [Português](readme.pt.md)
 
 
-👋 Bonjour à tous !  
+👋 Bonjour à toutes et à tous !  
+**Ingénieur en Science des Données | Machine Learning | IA Générative & LLMs | MLOps** <br>
+
 Je m'appelle **Luciano**, mais vous pouvez m'appeler **Lucho**.  
 Bienvenue sur mon profil GitHub !
+
+J'ai **plus de 6 ans d'expérience** dans le développement de modèles de Machine Learning, de pipelines de données et de solutions analytiques. Mon expertise couvre **l'IA générative, les grands modèles de langage (LLMs) et les agents d'IA**, avec un intérêt particulier pour **l'AI Safety, la gouvernance des données, la sécurité et la cybersécurité** appliquées aux environnements de données et d'intelligence artificielle.
 
 ---
 
 ## 📁 Projets et Dépôts principaux en Data Science, IA et Ingénierie
 
 - 🔬 [Data Science & Machine Learning](https://github.com/luchoxiii/Data-Scientist)
-  Ressources en science des données, modélisation statistique, machine learning et intelligence artificielle.
   - [Livres, Notes & Documentation Data Science](https://github.com/luchoxiii/Data-Scientist/tree/main/Apuntes)
   - [Projets en R pour Data Science](https://github.com/luchoxiii/Data-Scientist/tree/main/R)
   - [Projets en Python pour Machine Learning](https://github.com/luchoxiii/Data-Scientist/tree/main/Python)
-- 📊 [Data Analysis & Business Intelligence](https://github.com/luchoxiii/Data-Analyst)
-  Analyse de données, visualisation et outils BI.
+- 📊 [Data Analysis & Business Intelligence](https://github.com/luchoxiii/Data-Analyst)<br>
   - [Documentation Analyse de données](https://github.com/luchoxiii/Data-Analyst/tree/main/Apuntes)
     - [Power BI Documentation](https://github.com/luchoxiii/Data-Analyst/tree/main/Apuntes/PowerBi)
   - [Projets Power BI](https://github.com/luchoxiii/Data-Analyst/tree/main/PowerBI)
   - [Dashboards Tableau](https://github.com/luchoxiii/Data-Analyst/tree/main/Tableau)
 - 🏗️ [Data Engineering & Big Data](https://github.com/luchoxiii/Data-Engineering)
-  Pipelines de données, ETL, architecture de données et big data.
   - [Documentation Data Engineering](https://github.com/luchoxiii/Data-Engineering/tree/main/Notes)
 - 🤖 [Deep Learning & Intelligence Artificielle](https://github.com/luchoxiii/Deep-Learning)
-  Réseaux neuronaux, deep learning, computer vision et NLP.
   - [Livres et documentation Deep Learning](https://github.com/luchoxiii/Deep-Learning/tree/main/Books)
 - 📚 [Datasets, projets étudiants et recherches](https://github.com/luchoxiii/Students)
-  Jeux de données pour machine learning, data science et recherche.
   - [Datasets pour IA et analyse de données](https://github.com/luchoxiii/Students/tree/main/dataset)
 - 🛡️ [Cybersecurity & Ethical Hacking](https://github.com/luchoxiii/Cyber_Securitys)
-  Sécurité informatique, pentesting et analyse réseau.
   - [Documentation cybersécurité](https://github.com/luchoxiii/Cyber_Securitys/tree/main/Notes)
 - 💻 [JavaScript & Développement Web](https://github.com/luchoxiii/Javascript)
-  Scripts et projets web.
 - 🌍 [Analyse Géospatiale & SIG](https://github.com/luchoxiii/Geo-analysis)
-  Analyse spatiale, cartographie et systèmes d'information géographique.
 - ⚙️ [Automatisation, Scripts & Outils](https://github.com/luchoxiii/Automatizacion-Others)
-  Automatisation de processus, scripts et outils techniques.
   - [Documentation automatisation](https://github.com/luchoxiii/Automatizacion-Others/tree/main/Books)
+
+---
+
+## ☕ Soutenez mon travail
+
+Si l'un de mes projets vous a été utile et que vous souhaitez soutenir le développement de contenus open source, vous pouvez m'offrir un café.
+
+<a href="https://ko-fi.com/luchoxiii" target="_blank">
+  <img src="https://img.shields.io/badge/Ko--fi-☕%20Offrez--moi%20un%20café-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" />
+</a>
 
 ---
 
