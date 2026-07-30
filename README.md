@@ -34,7 +34,14 @@ Me llamo **Luciano**, pero pueden decirme **Lucho**.
 
 ---
 
-[Dame un Cafe](https://ko-fi.com/luchoxiii)
+## ☕ Apoya mi trabajo
+
+Si alguno de mis proyectos te resultó útil y querés apoyar el desarrollo de contenido abierto, podés invitarme un café.
+
+<a href="https://ko-fi.com/luchoxiii" target="_blank">
+  <img src="https://img.shields.io/badge/Ko--fi-☕%20Invítame%20un%20café-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" />
+</a>
+
 
 ---
 
