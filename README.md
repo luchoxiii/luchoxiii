@@ -20,6 +20,7 @@ Me llamo **Luciano**, pero pueden decirme **Lucho**.
   - [Tableau](https://github.com/luchoxiii/Data-Analyst/tree/main/Tableau)
 - 🏗️ [Ingeniería de Datos](https://github.com/luchoxiii/Data-Engineering)
   - [Libros, Apuntes & Documentación](https://github.com/luchoxiii/Data-Engineering/tree/main/Notes)
+  - [Proyectos](https://github.com/luchoxiii/Data-Engineering/tree/main/Proyectos)
 - 🤖 [Deep Learning](https://github.com/luchoxiii/Deep-Learning)
   - [Libros, Apuntes & Documentación](https://github.com/luchoxiii/Deep-Learning/tree/main/Books)
 - 📚 [Trabajos Propios, Alumnos & Datasets](https://github.com/luchoxiii/Students)
